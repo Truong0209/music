@@ -1,0 +1,36 @@
+name: offline_music_player
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Thư viện hỗ trợ phát nhạc [cite: 51, 62]
+  just_audio: ^0.10.5
+  
+  # Quản lý trạng thái ứng dụng [cite: 64]
+  provider: ^6.1.1
+  
+  # Lưu trữ dữ liệu đơn giản (Volume, Playlist) [cite: 65]
+  shared_preferences: ^2.2.2
+  
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Khai báo đường dẫn chứa nhạc và ảnh [cite: 138, 1442, 1445]
+  assets:
+    - assets/audio/
+    - assets/images/
